@@ -1,0 +1,251 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: My first collection
+meta:
+  id: wrk_f95340c6b07147eb8a7cd1bfdc9b3125
+  created: 1796243113007
+  modified: 1796243113007
+  description: ""
+collection:
+  - name: WK Radar API
+    meta:
+      id: fld_eee15b7d68954d6bb6807213f831f1f2
+      created: 1796312522957
+      modified: 1796312572225
+      sortKey: -1796312522957
+      description: ""
+    children:
+      - url: http://localhost/wk.api/api/v1/token
+        name: POST Token
+        meta:
+          id: req_8e40432ebe9544aea79b45e39021e103
+          created: 1796312709236
+          modified: 1796321844285
+          isPrivate: false
+          description: ""
+          sortKey: -1796312709237
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "empresa": "BASE DEMONSTRACAO",
+              "nomeUsuario": "API",
+              "senha": "suporte",
+              "idIntegrador": ""
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/empresarial/v1/cliente"
+        name: Get_Cliente
+        meta:
+          id: req_00c916a3a3254f5ab154def71b4ee8f1
+          created: 1796321236448
+          modified: 1796321957833
+          isPrivate: false
+          description: ""
+          sortKey: -1796278661927.5
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "empresa": "BASE DEMONSTRACAO",
+              "nomeUsuario": "API",
+              "senha": "suporte",
+              "idIntegrador": ""
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          disabled: false
+          token: "{{ _.token }}"
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/empresarial/v1/fornecedor"
+        name: Get_Fornecedor
+        meta:
+          id: req_b2935a72de014bbf9d9c30af443b250d
+          created: 1796322363410
+          modified: 1796322390371
+          isPrivate: false
+          description: ""
+          sortKey: -1796261638272.75
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "empresa": "BASE DEMONSTRACAO",
+              "nomeUsuario": "API",
+              "senha": "suporte",
+              "idIntegrador": ""
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          disabled: false
+          token: "{{ _.token }}"
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/empresarial/v1/filial"
+        name: Get_filial
+        meta:
+          id: req_3a47487423824fcbae356e5858807a75
+          created: 1796322409777
+          modified: 1796322415872
+          isPrivate: false
+          description: ""
+          sortKey: -1796253126445.375
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "empresa": "BASE DEMONSTRACAO",
+              "nomeUsuario": "API",
+              "senha": "suporte",
+              "idIntegrador": ""
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          disabled: false
+          token: "{{ _.token }}"
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/empresarial/v1/plano-contabil"
+        name: Get_plano-contabil
+        meta:
+          id: req_779d297d277147a58e84c4bbdd9ee309
+          created: 1796322662127
+          modified: 1796322670127
+          isPrivate: false
+          description: ""
+          sortKey: -1796248870531.6875
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "empresa": "BASE DEMONSTRACAO",
+              "nomeUsuario": "API",
+              "senha": "suporte",
+              "idIntegrador": ""
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          disabled: false
+          token: "{{ _.token }}"
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/empresarial/v1/plano-gerencial"
+        name: Get_plano-gerencial
+        meta:
+          id: req_a3ff7e6de9ad4ee8a9584fedf3f8a370
+          created: 1796322693355
+          modified: 1796322697974
+          isPrivate: false
+          description: ""
+          sortKey: -1796246742574.8438
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "empresa": "BASE DEMONSTRACAO",
+              "nomeUsuario": "API",
+              "senha": "suporte",
+              "idIntegrador": ""
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          disabled: false
+          token: "{{ _.token }}"
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    authentication:
+      type: apikey
+      key: ""
+      value: ""
+      disabled: false
+      addTo: header
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_0b6e6c0aba972bb32e115dcb2b608b5d2d22449c
+    created: 1796243165162
+    modified: 1796243165162
+environments:
+  name: Base Environment
+  meta:
+    id: env_0b6e6c0aba972bb32e115dcb2b608b5d2d22449c
+    created: 1796243165144
+    modified: 1796322255748
+    isPrivate: false
+  data:
+    base_url: http://localhost/wk.api
+    token: "{% response 'body', 'req_8e40432ebe9544aea79b45e39021e103',
+      'b64::JC50b2tlbg==::46b', 'always', 60 %}"
+    integrador: ""
+  subEnvironments:
+    - name: New Environment
+      meta:
+        id: env_5c9a9352056d4066a5e2cbb09ccdf0b4
+        created: 1796307120459
+        modified: 1796307120459
+        isPrivate: true
+        sortKey: 1796307120459
